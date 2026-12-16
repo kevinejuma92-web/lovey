@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Sheila ❤️</title>
+<style>
+  body {
+    background: #ffe6ee;
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+    overflow: hidden;
+    margin: 0;
+    padding: 20px;
+  }
+  .card {
+    background: white;
+    max-width: 420px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  }
+  h1 { color: #ff2e63; font-size: 28px; }
+  h2 { color: #ff6b9d; }
+  p { color: #444; font-size: 17px; line-height: 1.6; }
+  .big-heart { font-size: 70px; animation: beat 1s infinite; }
+  @keyframes beat {
+    0%,100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+  }
+  button {
+    background: #ff2e63;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 30px;
+    font-size: 17px;
+    cursor: pointer;
+  }
+  #love { display: none; }
+  .heart { position: fixed; top: -20px; animation: fall 4s linear infinite; font-size: 22px; }
+  @keyframes fall { to { transform: translateY(110vh); } }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="big-heart">❤️</div>
+  <h1>Happy 2 Months Anniversary</h1>
+  <h2>My Love, Sheila</h2>
+  <p>Hey beautiful,<br>Tap the button below, I have something for you...</p>
+  
+  <button onclick="showLove()">Click Me, My Love ❤️</button>
+
+  <div id="love">
+    <p>----------------------------------</p>
+    <p><b>Sheila shee ,</b></p>
+    <p>2 months ago, my life changed for the better.</p>
+    <p>You are not just my girlfriend, you are my peace, my smile, my favourite notification.</p>
+    <p>Every time I see your name on my phone, my heart does this... ❤️💓❤️</p>
+    <p>I know it's only 2 months, but I already know... I want many more months, years, and forever with you.</p>
+    <p><b>You make me blush, and you don't even know it.</b></p>
+    <p>  Thank you for loving me.</p>
+    <h2>Happy 2 Months, My Babe.<br>I Love You So Much, Sheila ❤️</h2>
+    <p>Forever Yours,<br><b>Kevine</b></p>
+  </div>
+</div>
+
+<script>
+  function showLove(){
+    document.getElementById('love').style.display = 'block';
+    // falling hearts
+    for(let i=0; i<30; i++){
+      let h = document.createElement('div');
+      h.className = 'heart';
+      h.innerHTML = '❤️';
+      h.style.left = Math.random()*100 + 'vw';
+      h.style.animationDelay = Math.random()*3 + 's';
+      document.body.appendChild(h);
+    }
+  }
+</script>
+
+</body>
+</html>
